@@ -6,6 +6,12 @@
 
 
 }
-*{
-background-color: aquamarine;
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(55,55,67);
+  color:white;
+ 
 }

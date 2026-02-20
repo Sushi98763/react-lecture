@@ -1,15 +1,22 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import UserCard from "./component/usercard"
 import './App.css'
 
+
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    
+    <div className=" container" >
 
-    <p> my name is sushil kannaujiaya</p>
+  <UserCard name="Love Rana" desc=" desc 1"/>
+
+  <UserCard name="Maharna Partab" desc=" desc 2"/>
+  <UserCard name="surabsh" desc=" desc 3"/>
+
+ 
+   
+
+
+
+    </div>
   )
 }
 
